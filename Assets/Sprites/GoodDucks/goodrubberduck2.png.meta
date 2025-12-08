@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: e4061a3cfa2bf3a4f8a94bb0a83fa707
+guid: f2180a6d2754d1041bc97a5c75af228e
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4040976273607712478
-    second: DecoyDuck_S_0
+      213: -4533236623849673401
+    second: goodrubberduck2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,12 +46,12 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 320
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -96,30 +96,17 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: DecoyDuck_S_0
+      name: goodrubberduck2_0
       rect:
         serializedVersion: 2
-        x: 18
-        y: 0
-        width: 65
-        height: 100
+        x: 221
+        y: 258
+        width: 705
+        height: 779
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ede5b26c28e641830800000000000000
-      internalID: 4040976273607712478
+      spriteID: 74d26a80f45b611c0800000000000000
+      internalID: -4533236623849673401
       vertices: []
       indices: 
       edges: []
@@ -138,7 +125,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -148,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      DecoyDuck_S_0: 4040976273607712478
+      goodrubberduck2_0: -4533236623849673401
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
